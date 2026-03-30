@@ -67,7 +67,7 @@ Instructions to run the code
 To run the code, run the following commands on the commandline:
 
 ```
-cd vivacity_research_challenge/
+cd traffic-simulator/
 python src/nash_equilibrium.py
 ```
 
@@ -84,6 +84,6 @@ the 2nd and 3rd last lines of nash_equilibrium.log
 To run the unit tests, run the following commands on the commandline:
 
 ```
-cd vivacity_research_challenge/test/
+cd traffic-simulator/test/
 python -m pytest .
 ```
